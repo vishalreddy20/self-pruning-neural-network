@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "lambda": 0.0001,
+      "accuracy": 46.17,
+      "sparsity": 37.404424036153614
+    },
+    {
+      "lambda": 0.005,
+      "accuracy": 48.07,
+      "sparsity": 40.36581392514251
+    },
+    {
+      "lambda": 0.05,
+      "accuracy": 48.54,
+      "sparsity": 55.98454376687669
+    }
+  ],
+  "config": {
+    "batch_size": 256,
+    "epochs": 10,
+    "lr": 0.001,
+    "gate_lr": 0.2,
+    "dropout": 0.3,
+    "lambda_values": [
+      0.0001,
+      0.005,
+      0.05
+    ],
+    "plot_lambda": 0.005,
+    "sparsity_threshold": 0.01,
+    "input_dim": 3072,
+    "hidden1": 512,
+    "hidden2": 256,
+    "num_classes": 10,
+    "data_root": "./data",
+    "plot_dpi": 200,
+    "results_json": "results.json",
+    "report_path": "report.md"
+  }
+}
